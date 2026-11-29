@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickCash Loans Receipt</title>
+<style>
+body{font-family:Arial;background:#e8f5e9;padding:15px}
+.box{background:white;max-width:420px;margin:auto;padding:20px;border-radius:14px;border:2px dashed #0a7a2e}
+h2{color:#0a7a2e;text-align:center}
+.center{text-align:center}
+button{width:100%;padding:12px;background:#0a7a2e;color:white;border:none;border-radius:8px;font-size:16px}
+</style>
+</head>
+<body>
+<div class="box" id="box">
+<h2>💰 QuickCash Loans</h2>
+<p class="center">Uganda | Official Receipt</p><hr>
+<p><b>Receipt No:</b> <span id="no"></span></p>
+<p><b>Date:</b> <span id="date"></span></p>
+<p><b>Sender:</b> <span id="name"></span></p>
+<p><b>Receiver:</b> <span id="receiver"></span></p>
+<p><b>Phone:</b> <span id="phone"></span></p>
+<p><b>Method:</b> <span id="method"></span></p>
+<p><b>Reason:</b> <span id="reason"></span></p>
+<p><b>Status:</b> <b style="color:green">✅ SENT - READY TO WITHDRAW</b></p>
+<h2 class="center">Amount: UGX <span id="amount"></span></h2>
+<p class="center">Present this receipt + ID to withdraw.<br>Thank you for using QuickCash Loans!</p>
+<button onclick="window.print()">Print / Save PDF</button>
+</div>
+<script>
+try{
+  let d=new URLSearchParams(location.search).get('d');
+  let data=JSON.parse(decodeURIComponent(atob(d)));
+  document.getElementById('no').innerText=data.no;
+  document.getElementById('date').innerText=data.date;
+  document.getElementById('name').innerText=data.no;
+  document.getElementById('receiver').innerText=data.receiver;
+  document.getElementById('phone').innerText=data.phone;
+  document.getElementById('method').innerText=data.method;
+  document.getElementById('reason').innerText=data.reason;
+  document.getElementById('amount').innerText=Number(data.amount).toLocaleString();
+}catch(e){ document.getElementById('box').innerHTML='<h2>Invalid / Expired Link</h2><p>Ask QuickCash Loans to resend receipt.</p>'; }
+</script>
+</body>
+</html>
