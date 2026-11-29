@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickCash Admin</title>
+<style>
+body{font-family:Arial;background:#f2f2f2;padding:15px}
+.box{background:white;max-width:500px;margin:auto;padding:15px;border-radius:12px}
+.card{border:1px solid #ddd;padding:10px;border-radius:8px;margin:8px 0}
+button{padding:8px 12px;background:#0a7a2e;color:white;border:none;border-radius:6px}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>QuickCash Admin</h2>
+<p><a href="index.html">← Create New</a> | <button onclick="clearAll()" style="background:red">Clear All</button></p>
+<div id="list"></div>
+</div>
+<script>
+let all=JSON.parse(localStorage.getItem('qc_receipts')||'[]');
+let html='';
+if(all.length==0) html='<p>No receipts yet.</p>';
+all.forEach(r=>{
+  let link=location.href.replace('admin.html','')+'receipt.html?d='+btoa(encodeURIComponent(JSON.stringify(r)));
+  html+=`<div class="card"><b>${r.no}</b> - UGX ${Number(r.amount).toLocaleString()}<br>${r.no} → ${r.receiver} (${r.phone})<br>${r.date}<br><button onclick="navigator.clipboard.writeText('${link}').then(()=>alert('Copied'))">Copy Link</button> <button onclick="window.open('${link}')">View</button></div>`;
+});
+document.getElementById('list').innerHTML=html;
+function clearAll(){ if(confirm('Clear all?')){ localStorage.removeItem('qc_receipts'); location.reload(); } }
+</script>
+</body>
+</html>
