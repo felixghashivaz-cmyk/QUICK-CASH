@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickCash Loans - Create Receipt</title>
+<style>
+body{font-# Static Sites — Host your website's frontend (React, Next.js, etc.) over a global CDN.
+
+> For the complete documentation index, see [llms.txt](https://render.com/llms.txt).
+
+You can deploy static websites (React, Next.js, etc.) to Render in just a few clicks. Serve your application frontends, blogs, and documentation sets over a global CDN, minimizing load times for your users around the world.
+
+*Static sites are fast and free to deploy.* After you link your site's Git repo, Render automatically updates your site with every push to your specified branch. Each site receives a unique `onrender.com` URL, and you can add your own [custom domains](<https://render.com/docs/custom-domains.md>).
+
+> *Deploying a _dynamic_ site, such as a Rails app?*
+>
+> Create a web service instead of a static site.
+
+Static sites count against your workspace's monthly included amounts of outbound bandwidth and pipeline minutes. You can track your usage in the [Render Dashboard](https://dashboard.render.com/billing#included-usage).
+
+## Get started
+
+In the [Render Dashboard](https://dashboard.render.com/), click *New > Static Site*:
+
+[image: Selecting Static Site from the New menu]
+
+Connect your repo, specify your build details (including which Git branch to deploy), and click *Deploy Static Site*. You're all set! Render kicks off your site's initial deploy.
+
+For extra help with popular static site generators, we have quickstarts for:
+
+- [Next.js](<https://render.com/docs/deploy-nextjs-app.md#deploy-as-a-static-site>)
+- [Vue.js](<https://render.com/docs/deploy-vue-js.md>)
+- [Hugo](<https://render.com/docs/deploy-hugo.md>)
+- [Docusaurus](<https://render.com/docs/deploy-docusaurus.md>)
+- [Svelte](<https://render.com/docs/deploy-svelte.md>)
+- [Jekyll](<https://render.com/docs/deploy-jekyll.md>)
+- [Gatsby](<https://render.com/docs/deploy-gatsby.md>)
+- [Create React App](<https://render.com/docs/deploy-create-react-app.md>)
+
+## Features
+
+### Global CDN
+
+Render serves your site over a blazing-fast, reliable, and secure global CDN. We cache your content on network edges around the world, ensuring the fastest possible load times for your users.
+
+### Pull request previews
+
+With each pull request to your site's deployed branch, Render can automatically generate a preview instance of the site with its own URL. This helps you quickly test out updates before merging.
+
+[Learn more about PR previews](<https://render.com/docs/service-previews.md>).
+
+### Redirects and rewrites
+
+Define [redirect and rewrite rules](<https://render.com/docs/redirects-rewrites.md>) for your site's paths directly from the Render Dashboard—no code required.
+
+Additionally, Render automatically redirects HTTP traffic to HTTPS.
+
+### Custom response headers
+
+Add [custom HTTP headers](<https://render.com/docs/static-site-headers.md>) to your site's responses for security and performance.
+
+### Immediate cache invalidation
+
+Render insulates your site against failure with [zero-downtime deploys](<https://render.com/docs/deploys.md#zero-downtime-deploys>). We build your site with every push to your deployed branch, and each build is fully atomic. As soon as a build succeeds, we deploy it and _immediately_ invalidate our CDN caches so your users always see the latest working version of your site.
+
+### DDoS protection
+
+Render provides free denial-of-service protection to all static sites and web services. [Learn more](<https://render.com/docs/ddos-protection.md>).
+
+### Brotli compression
+
+Render serves your content with [Brotli compression](https://en.wikipedia.org/wiki/brotli), which compresses better than gzip and makes your sites faster by reducing page sizes.
+
+### HTTP/2
+
+All Render sites and web services support [HTTP/2](https://http2.github.io/) by default, which means fewer client connections to your site and faster page loads.
+
+### Managed TLS certificates
+
+Render uses Let's Encrypt and Google Trust Services to automatically issue and renew TLS certificates for every site and service. There is no additional setup, and TLS certificates are always included for free.
+
+### Custom domains
+
+Your workspace includes an amount of [custom domains](<https://render.com/docs/custom-domains.md>) based on its plan:
+
+| Plan | Included domains |
+| --- | --- |
+| *Hobby* | 2 |
+| *Pro* | 15 |
+| *Scale* | 25 |
+
+Each custom domain you add beyond this amount costs $0.25 per month.
+
+Add [custom domains](<https://render.com/docs/custom-domains.md>) to your static site for free. Specify the domain on your site's Settings page in the [Render Dashboard](https://dashboard.render.com), then follow the instructions to update DNS with your provider:
+
+- [Cloudflare](<https://render.com/docs/configure-cloudflare-dns.md>)
+- [Namecheap](<https://render.com/docs/configure-namecheap-dns.md>)
+- [Other](<https://render.com/docs/configure-other-dns.md>)
+
+### Dependency installation
+
+By default, Render automatically attempts to detect and install your static site's dependencies. If you prefer to install dependencies manually, add a `SKIP_INSTALL_DEPS` [environment variable](<https://render.com/docs/configure-environment-variables.md>) to your site and set it to `true`. You can then include your own dependency installation as part of your site's build command.
+
+---
+
+##### Appendix: Glossary definitions
+
+###### web service
+
+Deploy this *service type* to host a dynamic application at a public URL.
+
+Ideal for full-stack web apps and API servers.
+
+Related article: https://render.com/docs/web-services.md
+
+###### outbound bandwidth
+
+The amount of network traffic you send to destinations outside of Render (HTTP responses, third-party API calls, and so on).
+
+Your workspace receives a monthly included amount of outbound bandwidth. If you exceed this amount, Render bills you for a supplementary amount.
+
+Related article: https://render.com/docs/outbound-bandwidth.md
+
+###### pipeline minutes
+
+The amount of time Render spends running *build commands* and *pre-deploy commands* for your services.
+
+Your workspace receives a monthly included amount of pipeline minutes. If you exceed this amount, Render bills you for a supplementary amount.
+
+Related article: https://render.com/docs/build-pipeline.md:Arial;background:#e8f5e9;padding:15px}
+.box{background:white;max-width:420px;margin:auto;padding:20px;border-radius:14px}
+h2{color:#0a7a2e;text-align:center;margin:0}
+.sub{text-align:center;color:#555;font-size:13px}
+label{font-weight:bold;font-size:13px}
+input,select{width:100%;padding:11px;margin:6px 0 10px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+button{width:100%;padding:13px;background:#0a7a2e;color:white;border:none;border-radius:8px;font-size:16px;font-weight:bold;margin-top:5px}
+.linkbox{display:none;background:#f0f8f0;padding:12px;border-radius:8px;margin-top:12px;word-break:break-all}
+a{color:#0a7a2e}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>💰 QuickCash Loans</h2>
+<p class="sub">Uganda | Create Client Receipt<br><a href="admin.html">Go to Admin →</a></p>
+
+<label>Sender Full Name</label>
+<input id="name" placeholder="John Kato">
+<label>Receiver Full Name</label>
+<input id="receiver" placeholder="Mary Nakato">
+<label>Receiver Phone</label>
+<input id="phone" placeholder="077xxxxxxx">
+<label>Amount (UGX)</label>
+<input id="amount" type="number" placeholder="50000">
+<label>Method</label>
+<select id="method"><option>MTN MoMo Uganda</option><option>Airtel Money Uganda</option><option>Cash</option><option>Bank Transfer</option></select>
+<label>Reason</label>
+<input id="for" placeholder="Loan Disbursement - To Withdraw">
+
+<button onclick="createReceipt()">Create Client + Generate Receipt</button>
+
+<div id="linkbox" class="linkbox">
+<b>✅ Receipt Created!</b><br>
+Receipt No: <b id="showNo"></b><br><br>
+Share this link to client:<br>
+<input id="shareLink" readonly>
+<button onclick="copyLink()">Copy Link</button>
+<button onclick="openLink()" style="background:#333">Open Receipt</button>
+</div>
+</div>
+
+<script>
+function createReceipt(){
+  let name=document.getElementById('name').value;
+  let receiver=document.getElementById('receiver').value;
+  let phone=document.getElementById('phone').value;
+  let amount=document.getElementById('amount').value;
+  let method=document.getElementById('method').value;
+  let reason=document.getElementById('for').value;
+  if(!name || !amount){ alert('Fill Sender Name and Amount'); return; }
+  let no='QC-'+Math.floor(100000+Math.random()*900000);
+  let date=new Date().toLocaleString();
+  let data={no:name,receiver:receiver,phone:phone,amount:amount,method:method,reason:reason,date:date,no:no};
+  // Save to Admin (this browser)
+  let all=JSON.parse(localStorage.getItem('qc_receipts')||'[]');
+  all.unshift(data);
+  localStorage.setItem('qc_receipts',JSON.stringify(all));
+  // Create shareable link - data is inside the link, so it works on any phone
+  let encoded=btoa(encodeURIComponent(JSON.stringify(data)));
+  let link=location.href.replace('index.html','').replace(/\/$/,'') + '/Receipt.html?d=' + encoded;
+  // If you are testing locally, use receipt.html?d=...
+  document.getElementById('showNo').innerText=no;
+  document.getElementById('shareLink').value=link;
+  document.getElementById('linkbox').style.display='block';
+  window._lastLink=link;
+}
+function copyLink(){ navigator.clipboard.writeText(document.getElementById('shareLink').value); alert('Link Copied!'); }
+function openLink(){ window.open(document.getElementById('shareLink').value,'_blank'); }
+</script>
+</body>
+  </html>
